@@ -1,0 +1,8 @@
+path: /Users/alejandroalemanaleman/Downloads/Universidad_local/TFG/QGIS/data/detection/final/capturas_fase1_tip_amb_reducido_revisado_rect
+
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: palmera
