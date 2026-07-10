@@ -41,10 +41,6 @@ CLASIFICADOR_PATH = "../../data/modelos/resnet-34.pth"
 
 ARQUITECTURA_CLASIFICADOR = "resnet34"
 
-# MUY IMPORTANTE:
-# Este orden debe coincidir con el class_to_idx usado al entrenar.
-# En tu caso habías usado:
-# {'canaria': 0, 'no_canaria': 1}
 CLASS_NAMES = ["canaria", "no_canaria"]
 
 # ----------------------------

@@ -4,14 +4,14 @@ from pathlib import Path
 import torch
 import torch.nn as nn
 
-from clasification.modelos.experiments import DATA_DIR, RESULTS_DIR, COMMON_CONFIG, EXPERIMENTS
-from clasification.modelos.model_creator import (
+from experiments import DATA_DIR, RESULTS_DIR, COMMON_CONFIG, EXPERIMENTS
+from model_creator import (
     build_model,
     create_optimizer,
     print_trainable_parameters
 )
 
-from clasification.modelos.train_test_utils import (
+from train_test_utils import (
     set_seed,
     get_device,
     create_dataloaders,

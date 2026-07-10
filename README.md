@@ -2,7 +2,7 @@ En este repositorio se incluye principalmente el código desarrollado y utilizad
 
 **Nota sobre los datos de prueba:**
 
-Aunque no se requiere explícitamente la inclusión de los datos, se han añadido algunas capturas aéreas junto con sus correspondientes archivos `.csv` y anotaciones `.txt` en formato YOLO. Estos ejemplos permiten disponer de una referencia y probar de forma independiente el funcionamiento del pipeline.
+Aunque no se requiere explícitamente la inclusión de los datos, se han añadido algunas capturas aéreas junto con sus correspondientes archivos `.csv` y anotaciones `.txt` en formato YOLO. Estos datos permiten disponer de una referencia y probar tanto el funcionamiento del pipeline completo, el anotador o el programa de ajuste de cajas delimitadoras (bounding boxes).
 
 ## Ejecución de la aplicación final
 

@@ -94,10 +94,6 @@ def calcular_matriz_confusion_deteccion(img_dir, gt_dir, pred_dir, conf_umbral, 
     - predicciones ya generadas por model.predict()
     - ground truth en formato YOLO
     - emparejamiento uno a uno por IoU
-
-    Convención de matriz:
-        [[TP, FP],
-         [FN, 0]]
     """
     TP = 0
     FP = 0
@@ -116,8 +112,6 @@ def calcular_matriz_confusion_deteccion(img_dir, gt_dir, pred_dir, conf_umbral, 
         gt_boxes_raw = leer_yolo_txt(gt_txt, tiene_conf=False)
         pred_boxes_raw = leer_yolo_txt(pred_txt, tiene_conf=True)
 
-        # Filtrar predicciones por confianza, por seguridad.
-        # Si has hecho predict(conf=conf_opt), ya deberían venir filtradas.
         pred_boxes_raw = [
             box for box in pred_boxes_raw
             if box[5] is not None and box[5] >= conf_umbral
@@ -128,7 +122,6 @@ def calcular_matriz_confusion_deteccion(img_dir, gt_dir, pred_dir, conf_umbral, 
 
         gt_usadas = set()
 
-        # Ordenar predicciones por confianza descendente
         pred_indices = sorted(
             range(len(pred_boxes_raw)),
             key=lambda i: pred_boxes_raw[i][5],
@@ -267,7 +260,6 @@ for model_name in model_names:
     curves = {}
 
     for x, y, xlabel, ylabel in metrics.curves_results:
-        # Nos quedamos con las curvas que tienen eje X = Confidence
         if xlabel == "Confidence":
             curves[ylabel] = {
                 "x": np.asarray(x),
@@ -280,8 +272,6 @@ for model_name in model_names:
     r_curve = curves["Recall"]["y"]
     f1_curve = curves["F1"]["y"]
 
-    # En tu caso solo hay una clase: palmera.
-    # Aun así, Ultralytics guarda las curvas con forma (n_clases, n_puntos)
     p_curve = p_curve[0]
     r_curve = r_curve[0]
     f1_curve = f1_curve[0]

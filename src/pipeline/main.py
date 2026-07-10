@@ -37,7 +37,7 @@ datos_dir = "../../data/capturas_aereas_palmeras"
 IMAGE_NAMES = [
     "tip_ud_mun_MOGA╠üN_UL_27.762190_-15.681617_LR_27.761403_-15.680342.png",
 ]
-# Para evaluar todas las imágenes  del directorio
+# Para evaluar todas las imágenes dentro del directorio:
 archivos_png = Path(datos_dir).glob('*.png')
 IMAGE_NAMES = [archivo.name for archivo in archivos_png]
 
@@ -93,11 +93,6 @@ def normalize_pred_class(value):
 def map_hibrid_de_to_class(value):
     """
     Convierte el campo Hibrid_de del CSV en canaria / no_canaria / None.
-
-    None significa que no se evalúa la clasificación:
-    - Palmera nueva
-    - valores vacíos
-    - valores desconocidos
     """
     if pd.isna(value):
         return None

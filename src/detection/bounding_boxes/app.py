@@ -7,7 +7,7 @@ from typing import List, Tuple, Optional
 import cv2 as cv
 from PIL import Image, ImageTk
 
-from funciones import (
+from functions import (
     BoxAnn,
     clamp,
     box_contains_point,

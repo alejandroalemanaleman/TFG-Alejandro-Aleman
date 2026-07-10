@@ -11,7 +11,7 @@ CSV_PATH = Path("data/processed/palmeras_seleccionadas.csv")
 
 IMG_DIR = Path("data/capturas_aereas_palmeras")
 
-OUTPUT_DIR = Path("/Users/alejandroalemanaleman/Downloads/Universidad_local/TFG/QGIS/data/clasification/final/clasificador_binario_prueba")
+OUTPUT_DIR = Path("/Users/alejandroalemanaleman/Downloads/Universidad_local/TFG/QGIS/data/clasification/final/clasificador_dataset")
 
 COL_BASE = "base_name"
 COL_CLASS = "final_class"

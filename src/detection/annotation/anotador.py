@@ -3,7 +3,7 @@ import cv2 as cv
 import pandas as pd
 import sys
 
-from detection.annotation.funciones import *
+from functions import *
 
 # -------------------------
 # RUTAS

@@ -1,6 +1,6 @@
 from pathlib import Path
 import pandas as pd
-from clasification.seleccion_palmeras.funciones import *
+from functions import *
 
 # =========================
 # CONFIGURACIÓN
@@ -16,7 +16,7 @@ RANDOM_STATE = 42
 MAX_PER_IMAGE = 5
 
 COL_IMAGE = "base_name"
-COL_TIPO = "Hibrid_de"        # tipo de palmera
+COL_TIPO = "Hibrid_de" 
 COL_TIP_AMB = "tipo_amb"      
 COL_BBOX_W = "bbox_w_norm"
 COL_BBOX_H = "bbox_h_norm"

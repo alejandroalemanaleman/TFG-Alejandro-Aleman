@@ -16,19 +16,6 @@ from pyproj import Transformer
 def crear_mapa_gran_canaria(wms_url, wms_layer):
     """
     Crea un mapa interactivo centrado en Gran Canaria.
-
-    Parameters
-    ----------
-    wms_url : str
-        URL del servicio WMS.
-
-    wms_layer : str
-        Nombre de la capa WMS.
-
-    Returns
-    -------
-    folium.Map
-        Mapa interactivo.
     """
 
     centro_gc = [27.95, -15.60]
@@ -84,49 +71,6 @@ def pedir_recorte_wms(
 ):
     """
     Solicita al WMS una imagen rectangular alrededor de un punto.
-
-    El punto se recibe en latitud/longitud EPSG:4326.
-    Después se transforma a EPSG:32628 para crear un BBOX en metros.
-
-    Parameters
-    ----------
-    wms_url : str
-        URL del servicio WMS.
-
-    layer : str
-        Nombre de la capa WMS.
-
-    lat : float
-        Latitud del punto seleccionado.
-
-    lon : float
-        Longitud del punto seleccionado.
-
-    ancho_m : float
-        Ancho real del recorte en metros.
-
-    alto_m : float
-        Alto real del recorte en metros.
-
-    width : int
-        Anchura de la imagen de salida en píxeles.
-
-    height : int
-        Altura de la imagen de salida en píxeles.
-
-    output_dir : str or Path
-        Carpeta de salida.
-
-    crs : str
-        CRS usado para el BBOX WMS.
-
-    Returns
-    -------
-    image : PIL.Image
-        Imagen devuelta por el WMS.
-
-    info : dict
-        Información técnica del recorte.
     """
 
     output_dir = Path(output_dir)
