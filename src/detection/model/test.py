@@ -240,7 +240,8 @@ for model_name in model_names:
         project=str(output_dir),
         name=val_dir_name,
         exist_ok=True,
-        plots=True
+        plots=True,
+        imgsz=800
     )
 
     print("\n========== MÉTRICAS TEST ==========")

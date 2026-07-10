@@ -24,7 +24,7 @@ for model_name in model_names:
         model.train(
             data="palmeras.yaml",
             epochs=500,
-            patience=30,
+            patience=10,
             imgsz=800,
             batch=8,
             workers=2,
@@ -39,7 +39,7 @@ for model_name in model_names:
         model.train(
             data="palmeras.yaml",
             epochs=500,
-            patience=30,
+            patience=10,
             imgsz=800,
             batch=8,
             workers=2,
