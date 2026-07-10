@@ -1,5 +1,7 @@
 # main.py
 
+# Para ejecutar app: streamlit run main.py
+
 from pathlib import Path
 
 import streamlit as st
@@ -34,8 +36,8 @@ WMS_LAYER = "ortoexpress"
 # ----------------------------
 # Modelos
 # ----------------------------
-DETECTOR_PATH = "/Users/alejandroalemanaleman/Downloads/Universidad_local/TFG/QGIS/data/detection/results/training/RT-DETR/tfg_deteccion_palmeras_x/weights/best.pt"
-CLASIFICADOR_PATH = "/Users/alejandroalemanaleman/Downloads/Universidad_local/TFG/QGIS/data/clasification/results/RN34_finetuning_all_layers/best_model.pth"
+DETECTOR_PATH = "../../data/modelos/rt-detr-x.pt"
+CLASIFICADOR_PATH = "../../data/modelos/resnet-34.pth"
 
 ARQUITECTURA_CLASIFICADOR = "resnet34"
 

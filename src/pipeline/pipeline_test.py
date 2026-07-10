@@ -22,16 +22,16 @@ except ImportError:
 # RUTAS
 # ============================================================
 
-DETECTOR_WEIGHTS = "rt-detr-x.pt"
+DETECTOR_WEIGHTS = "../../data/modelos/rt-detr-x.pt"
 
-CLASSIFIER_WEIGHTS = "resnet-34.pth"
+CLASSIFIER_WEIGHTS = "../../data/modelos/resnet-34.pth"
 CLASS_TO_IDX_JSON = "class_to_idx.json"
 
-TEST_IMAGES_DIR = "data/capturas_aereas_palmeras"
+TEST_IMAGES_DIR = "../../data/capturas_aereas_palmeras"
 
 # Carpeta con un CSV por imagen.
 # Cada CSV debe tener el mismo nombre base que la imagen.
-datos_dir = "data/capturas_aereas_palmeras"
+datos_dir = "../../data/capturas_aereas_palmeras"
 
 # Para evaluar imágenes espcíficas del directorio, sino comentar las dos lineas debajo
 IMAGE_NAMES = [
